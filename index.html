@@ -6,7 +6,7 @@
         <meta name="author" content="Lateefat Obisesan">
         <meta name="description" content="GIRL'sGIRL - Premium Boutique Delivery Service"">
         <meta name="keywords" content="html, css, web, web development, MapBox, javascript,">
-        <link rel="icon" href="" type="image/x-icon">
+        <link rel="icon" href="./assets/media/favicon.jpeg" type="image/x-icon">
         <script src="./assets/script/girl's.js" type="module" defer></script>
         <link href="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.css" rel="stylesheet">
         <script src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script>
@@ -20,28 +20,52 @@
                     <h1>GIRL'sGIRL</h1>
                     <nav>
                         <ul class="flex">
-                            <li><a href="#">About</a></li>
-                            <li><a href="#">Contact</a></li>
-                            <li><a href="#">Projects</a></li>
-                            <li><a href="#">Team</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#map"><Track></Track></a></li>
                         </ul>
                     </nav>
                 </div>
             </header>
             <main>
-               <section class="">
-                <div class="about">
-                    <h2></h2>
-                    <p></p>
-                    <a href="#">Know more</a>
-                </div>
+                <section class="hero-video">
+                    <video autoplay muted loop id="bg-video">
+                        <source src="" type="video/mp4">
+                    </video>
+                    <div class="overlay">
+                        <h2>Speedy. Stylish. Pink.</h2>
+                        <p>The delivery service designed for the girls.</p>
+                    </div>
+                </section>
+              <section id="about">
+                    <div class="about">
+                        <h2>Your New Bestie in Delivery</h2>
+                        <p>GIRL'sGIRL isn't just a delivery service; it's a lifestyle. From emergency coffee runs to midnight floral surprises, we handle your packages with the care they deserve. Professional, reliable, and always on time.</p>
+                        <a href="#services" class="btn">Explore Services</a>
+                    </div>
+                </section>
+                <section id="services" class="image-section">
+                    <div class="container">
+                        <h2>Our Premium Services</h2>
+                        <div class="grid">
+                            <div class="card">
+                                <img src="./assets/media/flowers.jpg" alt="Flowers">
+                                <h3>Floral Express</h3>
+                            </div>
+                            <div class="card">
+                                <img src="./assets/media/gift.jpg" alt="Gift">
+                                <h3>Curated Gifts</h3>
+                            </div>
+                        </div>
+                    </div>
+                </section>
                 <div id="map"></div>
                 <section id="contact">
                     <h3>Get in Touch</h3>
                     <p>Have questions about your delivery? Our team is available</p>
-                    <p> hello@girlsgirl.com</p>
-                </section>
-               </section> 
+                    <p class="email"> hello@girlsgirl.com</p>
+                </section> 
             </main>
            <footer>
             <p>&copy; 2026 GIRL'sGIRL Premium Delivery. All right reserved.</p>
