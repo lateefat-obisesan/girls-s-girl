@@ -46,6 +46,5 @@ The website is fully responsive and optimized for:
 Lateefat Obisesan  
 
 ## Live Demo
-
-View the project ![here](https://lateefat-obisesan.github.io/girls-girl/):
+View the project [here](https://lateefat-obisesan.github.io/girls-girl/) to view the live website.
  
