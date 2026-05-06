@@ -4,10 +4,11 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="author" content="Lateefat Obisesan">
-        <meta name="description" content="GIRL'sGIRL - Premium Boutique Delivery Service"">
-        <meta name="keywords" content="html, css, web, web development, MapBox, javascript,">
+        <meta name="description" content="GIRL'sGIRL - Premium Boutique Delivery Service">
+        <meta name="keywords" content="html, css, web, web development, MapBox, javascript">
         <link rel="icon" href="./assets/media/favicon.jpeg" type="image/x-icon">
         <script src="./assets/script/girl's.js" type="module" defer></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap">
         <link href="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.css" rel="stylesheet">
         <script src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script>
         <link rel="stylesheet" href="./assets/style/index.css" media="all">
@@ -23,7 +24,8 @@
                             <li><a href="#about">About</a></li>
                             <li><a href="#contact">Contact</a></li>
                             <li><a href="#services">Services</a></li>
-                            <li><a href="#map"><Track></Track></a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#map-section">Track</a></li>
                         </ul>
                     </nav>
                 </div>
@@ -31,7 +33,7 @@
             <main>
                 <section class="hero-video">
                     <video autoplay muted loop id="bg-video">
-                        <source src="./assets/media/Video Project.mp4" type="video/mp4">
+                        <source src="./assets/media/background.mp4" type="video/mp4">
                     </video>
                     <div class="overlay">
                         <h2>Speedy. Stylish. Pink.</h2>
@@ -41,32 +43,62 @@
               <section id="about">
                     <div class="about">
                         <h2>Your New Bestie in Delivery</h2>
-                        <p>GIRL'sGIRL isn't just a delivery service,it's a lifestyle. 
-                            From emergency coffee runs to midnight floral surprises, 
-                            we handle your packages with the care they deserve. Professional, reliable, and always on time.
+                        <p> 
+                            GIRL'sGIRL is a boutique delivery service specializing in flowers,
+                            gift wrapping, and personalized package delivery. We help customers
+                            send meaningful surprises, beautifully wrapped gifts, and important
+                            packages safely and on time.
                         </p>
-                        <a href="#about" class="btn">Know more</a>
+                        <p>
+                            Our mission is simple, deliver elegance, reliability, and happiness
+                            with every package. Whether it is a floral arrangement, a carefully
+                            wrapped present, or a special delivery, we handle every order with
+                            professionalism and attention to detail.
+                        </p>
                     </div>
                 </section>
                 <section id="services">
                     <div class="container">
-                        <h2>Our Premium Services</h2>
-                        <div class="grid">
-                            <div class="card">
-                                <img src="./assets/media/flowers.jpg" alt="Flowers">
-                                <h3>Floral Express</h3>
-                            </div>
-                            <div class="card">
-                                <img src="./assets/media/gift.jpg" alt="Gift">
-                                <h3>Curated Gifts</h3>
-                            </div>
-                        </div>
+                        <h2>Our Services</h2>
+                        <p>
+                            GIRL'sGIRL provides premium delivery solutions focused on flowers,
+                            curated gifts, and secure package transportation. Customers can
+                            request floral deliveries for celebrations, professional gift
+                            wrapping for special occasions, and reliable same-day or scheduled
+                            deliveries.
+                        </p>
+                        <p>
+                            We combine modern tracking technology with personalized service,
+                            ensuring every delivery arrives safely, beautifully presented,
+                            and exactly when expected.
+                        </p>
                     </div>
                 </section>
+                <section id="gallery">
+                <div class="gallery">
+                    <img src="./assets/media/flower1.jpg" alt="a pink flower">
+                    <img src="./assets/media/flower2.jpg" alt="a yellow bouquet">
+                    <img src="./assets/media/gift-wrap1.jpg" alt="a pink gift wrap">
+                    <img src="./assets/media/flower3.jpg" alt="a white floral">
+                    <img src="./assets/media/gift-wrap2.jpg" alt="a beautiful wrap">
+                    <img src="./assets/media/flower4.jpg" alt="a pink floral">
+                    <img src="./assets/media/flower5.jpg" alt="a different flower">
+                     <img src="./assets/media/gift-wrap3.jpg" alt="a gift wrap with arabic written on it">
+                </div>
+                <div class="gallery-nav">
+                    <button class="nav-btn" id="prevBtn">&#10094;</button>
+                    <button class="nav-btn" id="nextBtn">&#10095;</button>
+                </div>
+            </section>
+            <section id="map-section">
+                <h2>Track Your Delivery</h2>
+                <p>Click the button below to see your live delivery status.</p>
+                <button id="track-btn" class="btn">Track My Order</button>
                 <div id="map"></div>
+            </section>
                 <section id="contact">
                     <h3>Get in Touch</h3>
-                    <p>Have questions about your delivery? Our team is available</p>
+                    <p>Have questions about your delivery? Our support team is ready to help.</p>
                     <p class="email"> hello@girlsgirl.com</p>
                 </section> 
             </main>
