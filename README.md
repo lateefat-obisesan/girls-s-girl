@@ -27,7 +27,7 @@ This project uses:
 3. The map centers on the user's location
 4. A marker is placed at the exact position
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - HTML
 - CSS
